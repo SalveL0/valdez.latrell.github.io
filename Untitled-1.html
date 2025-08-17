@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latrell Valdez - Personal Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background: #fff;
+      color: #111;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #fff !important;
+      border-bottom: 1px solid #eee;
+      padding: 1rem 2rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 6rem 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      line-height: 1.3;
+    }
+
+    .hero .lead {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    .hero img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+
+    /* Section background */
+    .section {
+      background: #fafafa; 
+      padding: 4rem 2rem;
+      width: 100%;
+    }
+
+    /* Card */
+    .card {
+      border: 1px solid #eee;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+      background: #fff;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0px 12px 24px rgba(0, 0, 0, 0.12);
+    }
+    .card img {
+      object-fit: cover;
+      height: 200px;
+      transition: transform 0.3s ease;
+    }
+    .card:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Expand details */
+    .card-details {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: all 0.4s ease;
+    }
+    .card:hover .card-details {
+      max-height: 400px;
+      opacity: 1;
+      margin-top: 10px;
+    }
+
+    /* plus/minus */
+    .toggle-icon::before {
+      content: "\f4fe"; /* plus-circle */
+      font-family: "bootstrap-icons";
+      font-size: 1.5rem;
+      color: #666;
+      display: inline-block;
+      transition: color 0.3s ease, content 0.3s ease;
+    }
+    .card:hover .toggle-icon::before {
+      content: "\f2d7"; /* dash-circle (minus) */
+      color: #000;
+    }
+
+    /* Feedback section */
+    .feedback-card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+      padding: 2rem;
+    }
+    .feedback-card h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .feedback-card .form-control {
+      border-radius: 8px;
+      transition: 0.3s ease;
+    }
+    .feedback-card .form-control:focus {
+      border-color: #0d6efd;
+      box-shadow: 0px 0px 8px rgba(13, 110, 253, 0.25);
+    }
+    .feedback-icon {
+      font-size: 2.5rem;
+      color: #0d6efd;
+      display: block;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">LV</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#about-family">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#hobbies-favorites">Hobbies & Favorites</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sports">Sports</a></li>
+        <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" data-aos="fade-up">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <img src="img/331463614_2085475891642984_1853220266787944344_n.jpg" alt="Latrell">
+        <h1 class="mb-3">Hello, my name is <br><span class="fw-bold">Latrell Valdez</span></h1>
+      </div>
+      <div class="col-md-6 text-center text-md-start">
+        <h1 class="mb-3">I am currently a CS student in Pamantasan ng Lungsod ng Muntinlupa.</h1>
+        <p class="lead">This is my personal page where I share my hobbies, family, favorites, and sports interests.</p>
+        <button class="btn btn-dark mt-3">Welcome!</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About + Family -->
+<section id="about-family" class="section">
+  <div class="container">
+    <h2 class="mb-4 text-center">About Me & Family</h2>
+    <div class="row g-4">
+      <!-- About -->
+      <div class="col-md-6" data-aos="fade-up">
+        <div class="card h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-person-circle fs-2 mb-2"></i>
+            <h5 class="card-title">About Me</h5>
+            <p class="text-muted">"This too shall pass" is a quote that resonated with me deeply - although a bit generic. Everything in life is temporary, so I must enjoy the fleeting moments of joy and embrace the hardships in life, knowing it won't last forever.</p>
+            <div class="toggle-icon"></div>
+            <div class="card-details">
+              <p>I enjoy exploring new ideas, tackling challenges, and growing with every experience. This page is where I share bits of myself and what I enjoy most.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Family -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="150">
+        <div class="card h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-people fs-2 mb-2"></i>
+            <h5 class="card-title">My Family</h5>
+            <p class="text-muted">They are my biggest supporters and my main source of joy.</p>
+            <div class="toggle-icon"></div>
+            <div class="card-details">
+              <ul class="list-unstyled mt-3">
+                <li><i class="bi bi-person-fill me-2 "></i> Mom – Gladys C. Boncalon</li>
+                <li><i class="bi bi-person-fill me-2 "></i> Dad – Dennis G. Valdez</li>
+                <li><i class="bi bi-person-fill me-2 "></i> Sister – Latriz B. Valdez</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Hobbies + Favorites -->
+<section id="hobbies-favorites" class="section">
+  <div class="container">
+    <h2 class="mb-4 text-center">Hobbies & Favorites</h2>
+    <div class="row g-4">
+      <!-- Movies -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="card h-100">
+          <img src="img/truman+show.png" class="card-img-top" alt="Movies">
+          <div class="card-body text-center">
+            <i class="bi bi-film fs-2 mb-2"></i>
+            <h5 class="card-title">TV Shows/Movies/Anime</h5>
+            <p class="text-muted">Psychological Horror & Horror</p>
+            <div class="toggle-icon"></div>
+            <div class="card-details">
+              <p>I love any films or shows that unsettles certainty, challenges my perception of reality, and reminds me that our understanding of the world is limited to the self. Stories like The Truman Show reveal how flawed perception can be—we can be wrong about the world, blind to the bigger picture, and unaware that reality itself is always in motion.
+                  </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Gaming -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="card h-100">
+          <img src="img/alexey-savchenko-k4Akpt5-Sfk-unsplash.jpg" class="card-img-top" alt="Gaming">
+          <div class="card-body text-center">
+            <i class="bi bi-controller fs-2 mb-2"></i>
+            <h5 class="card-title">Gaming</h5>
+            <p class="text-muted">Sandbox & Indie Games</p>
+            <div class="toggle-icon"></div>
+            <div class="card-details">
+              <p>Video games, too, have this power: Psychological Games like Silent Hill delves deep into human psyche, exposing hidden fears and ugly truths. However, sometimes I need to step back and have a break, sandbox games like Factorio and Minecraft - Factorio distracts my mind by pulling me into the challenge of optimazation and automation. While, Minecraft relaxes my mind by letting me create freely, and express my creativity.  </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Music -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="card h-100">
+          <img src="img/mohammad-metri-1oKxSKSOowE-unsplash.jpg" class="card-img-top" alt="Music">
+          <div class="card-body text-center">
+            <i class="bi bi-music-note-beamed fs-2 mb-2"></i>
+            <h5 class="card-title">Music</h5>
+            <div class="toggle-icon"></div>
+            <div class="card-details">
+              <p>Music can help fill the void with mundane tasks, I usually listen to varying genres depending on my mood - to mirror how i feel or just to help me keep focus on my tasks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Food -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="card h-100">
+          <img src="img/eiliv-aceron-vWNqcoSW4Tc-unsplash.jpg" class="card-img-top" alt="Food">
+          <div class="card-body text-center">
+            <i class="bi bi-egg-fried fs-2 mb-2"></i>
+            <h5 class="card-title">Food</h5>
+            <p class="text-muted">Munggo, Tokwa, and anything spicy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sports -->
+<section id="sports" class="section">
+  <div class="container">
+    <h2 class="mb-4 text-center">Sports</h2>
+    <div class="row g-4">
+      <!-- Baseball -->
+      <div class="col-md-6" data-aos="fade-up">
+        <div class="card h-100">
+          <img src="img/mick-haupt-4lrSbFyLhvk-unsplash.jpg" class="card-img-top" alt="Baseball">
+          <div class="card-body text-center">
+            <h5 class="card-title">Baseball</h5>
+            <p>I used to play Baseball, and still do occasianally.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Badminton -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="card h-100">
+          <img src="img/glen-carrie-H3DPSERMnpk-unsplash.jpg" class="card-img-top" alt="Badminton">
+          <div class="card-body text-center">
+            <h5 class="card-title">Badminton</h5>
+            <p>I play badminton weekly recently.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Feedback -->
+<section id="feedback" class="section">
+  <div class="container">
+    <div class="feedback-card" data-aos="fade-up">
+      <div class="feedback-icon"><i class="bi bi-chat-dots"></i></div>
+      <h2>Feedback</h2>
+      <form>
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" placeholder="Enter your name">
+        </div>
+        <div class="mb-3">
+          <label for="feedback-text" class="form-label">Your Feedback</label>
+          <textarea class="form-control" id="feedback-text" rows="4" placeholder="Write your feedback here..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Submit</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true,
+  });
+</script>
+</body>
+</html>
